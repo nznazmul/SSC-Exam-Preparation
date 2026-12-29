@@ -66,13 +66,22 @@ function loadChatHistory(): StudyAiMessage[] {
     if (!raw) return [WELCOME_MESSAGE];
     const parsed = JSON.parse(raw) as unknown;
     if (!Array.isArray(parsed) || parsed.length === 0) return [WELCOME_MESSAGE];
-    const valid = parsed.filter(
-      (m): m is StudyAiMessage =>
-        Boolean(m) &&
-        typeof m === 'object' &&
-        ((m as StudyAiMessage).role === 'user' || (m as StudyAiMessage).role === 'assistant') &&
-        typeof (m as StudyAiMessage).text === 'string'
-    );
+    const valid = parsed
+      .filter(
+        (m): m is StudyAiMessage =>
+          Boolean(m) &&
+          typeof m === 'object' &&
+          ((m as StudyAiMessage).role === 'user' || (m as StudyAiMessage).role === 'assistant') &&
+          typeof (m as StudyAiMessage).text === 'string'
+      )
+      .map((m) => ({
+        ...m,
+        modelUsed: m.modelUsed
+          ? m.modelUsed.replace(/\s*\([^)]*\)/g, '').trim() === 'দ্রুত'
+            ? 'দ্রুত উত্তর'
+            : 'বিস্তারিত উত্তর'
+          : undefined,
+      }));
     return valid.length > 0 ? valid.slice(-40) : [WELCOME_MESSAGE];
   } catch {
     return [WELCOME_MESSAGE];
@@ -464,7 +473,7 @@ export function StudyAiChat({
                   ? 'bg-white text-[#0F6B4D] shadow-xs'
                   : 'text-[#52635B] hover:text-[#14241D]'
               }`}
-              title="বিস্তারিত উত্তর (Gemini Helium)"
+              title="বিস্তারিত উত্তর মোড"
             >
               <Sparkles className="h-3 w-3" />
               বিস্তারিত
@@ -477,7 +486,7 @@ export function StudyAiChat({
                   ? 'bg-white text-[#B07D2B] shadow-xs'
                   : 'text-[#52635B] hover:text-[#14241D]'
               }`}
-              title="দ্রুত উত্তর (Flash Lite)"
+              title="দ্রুত উত্তর মোড"
             >
               <Zap className="h-3 w-3" />
               দ্রুত
