@@ -1,0 +1,88 @@
+import type { WrittenQuestion } from '../../types';
+
+export const ENGLISH1_WRITTEN: WrittenQuestion[] = [
+  {
+    id: 'english1-w-1',
+    type: 'Writing (Paragraph)',
+    marks: '10 Marks',
+    title: 'Write a paragraph on "A School / Madrasah Library"',
+    stem: 'Answer the following guiding questions: (a) What is a library? (b) Where is your library located? (c) How many books are there? (d) How do students use it? (e) Why is it important?',
+    answerOutline: [
+      'Topic sentence: Define a library as a storehouse of knowledge.',
+      'Body sentences: Describe location, seating arrangement, shelves of Islamic, Bangla, English, Science, and history books, librarian role, and borrowing card system.',
+      'Conclusion: Emphasize how regular reading develops intellect and character.',
+    ],
+    topic: 'Paragraph Writing',
+    yearTag: 'Board Pattern 2025',
+  },
+  {
+    id: 'english1-w-2',
+    type: 'Writing (Paragraph)',
+    marks: '10 Marks',
+    title: 'Write a paragraph on "Deforestation" / "Tree Plantation"',
+    stem: 'Include the causes of cutting trees, its impact on climate change, and practical solutions for planting more trees.',
+    answerOutline: [
+      'Causes: Rapid population growth, urbanization, fuelwood, and unplanned agriculture.',
+      'Effects: Global warming, rise in CO₂, irregular rainfall, cyclones, loss of biodiversity, and river erosion.',
+      'Solution: Mass tree plantation drives (June–July), protecting the Sundarbans, and raising public awareness.',
+    ],
+    topic: 'Paragraph Writing',
+    yearTag: 'Board Pattern 2024',
+  },
+  {
+    id: 'english1-w-3',
+    type: 'Completing Story',
+    marks: '10 Marks',
+    title: 'Complete the story: "Unity is Strength" (An Old Farmer and His Quarrelsome Sons)',
+    stem: 'Once upon a time, there was an old farmer in a village. He had four sons who always quarrelled with one another...',
+    answerOutline: [
+      'Title: Unity is Strength.',
+      'Plot: The dying farmer asks his sons to break a bundle of sticks together—they fail. Then he unties the bundle and gives one stick each—they break them easily.',
+      'Moral: If they stay united, no one can harm them; divided, they will fall.',
+    ],
+    topic: 'Completing Story',
+    yearTag: 'Board Pattern 2025',
+  },
+  {
+    id: 'english1-w-4',
+    type: 'Email / Letter',
+    marks: '10 Marks',
+    title: 'Write an email to your friend congratulating him/her on a brilliant Dakhil result',
+    stem: 'Suppose your friend Arif/Fatema achieved GPA 5 in the Dakhil examination. Write a short, warm email.',
+    answerOutline: [
+      'Header: To, From, Subject (Heartiest congratulations on your brilliant result!).',
+      'Opening: Express joy after hearing the news of GPA 5.',
+      'Body: Praise hard work, regularity, and prayers; encourage continued dedication for Alim level.',
+      'Closing: Best wishes and warm regards.',
+    ],
+    topic: 'Email Writing',
+    yearTag: 'Board Pattern 2024',
+  },
+  {
+    id: 'english1-w-5',
+    type: 'Dialogue',
+    marks: '10 Marks',
+    title: 'Write a dialogue between two friends about the importance of learning English',
+    answerOutline: [
+      'Greetings: Natural opening between two friends (e.g., Karim & Rahim).',
+      'Key points: English as an international language, higher education, IT & freelancing, global communication, and reading scientific research.',
+      'Practice tips: Daily reading, listening, vocabulary notebook, and speaking without fear.',
+    ],
+    topic: 'Dialogue Writing',
+    yearTag: 'Board Pattern 2025',
+  },
+  {
+    id: 'english1-w-6',
+    type: 'Graph / Chart',
+    marks: '10 Marks',
+    title: 'Describe a chart showing the percentage of internet users in Bangladesh (2015–2024)',
+    stem: 'Sample data: 2015 (15%), 2018 (32%), 2020 (48%), 2022 (62%), 2024 (75%). Summarize the trend clearly.',
+    answerOutline: [
+      'Overview: State what the chart shows and highlight the consistent upward trend from 15% to 75%.',
+      'Key comparisons: Mention the steepest rise between 2018 and 2022 due to smartphones and online education.',
+      'Conclusion: Note how digital access boosts education, e-commerce, and information sharing.',
+    ],
+    topic: 'Graph & Chart',
+    yearTag: 'Board Pattern 2024',
+  },
+];

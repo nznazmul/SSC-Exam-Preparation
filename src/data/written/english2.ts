@@ -1,0 +1,87 @@
+import type { WrittenQuestion } from '../../types';
+
+export const ENGLISH2_WRITTEN: WrittenQuestion[] = [
+  {
+    id: 'english2-w-1',
+    type: 'Formal Letter',
+    marks: '10 Marks',
+    title: 'Application to the Superintendent/Principal for a Transfer Certificate or Full Free Studentship',
+    stem: 'Write an application to the Principal of your madrasah praying for a full free studentship on financial grounds.',
+    answerOutline: [
+      'Date & Inside Address: The Principal / Superintendent, (Madrasah Name & Address).',
+      'Subject: Prayer for a full free studentship.',
+      'Body: State your class, good academic record, father’s modest income/family burden, and polite request for fee waiver.',
+      'Closing: Yours obediently, Name, Class, Roll.',
+    ],
+    topic: 'Formal Letter',
+    yearTag: 'Board Pattern 2025',
+  },
+  {
+    id: 'english2-w-2',
+    type: 'CV & Cover Letter',
+    marks: '8 Marks',
+    title: 'Write a CV with a cover letter for the post of an Assistant Teacher / Computer Operator',
+    answerOutline: [
+      'Cover Letter: Address the employer, mention the advertisement source, highlight qualifications, and enclose the CV.',
+      'CV Sections: Personal Information, Career Objective, Educational Qualifications (table format with exam, GPA, year, board), Skills, Language Proficiency, and References.',
+    ],
+    topic: 'CV with Cover Letter',
+    yearTag: 'Board Pattern 2025',
+  },
+  {
+    id: 'english2-w-3',
+    type: 'Composition',
+    marks: '12 Marks',
+    title: 'Write a composition on "Duties of a Student" or "Your Aim in Life"',
+    answerOutline: [
+      'Introduction: Student life is the seed-time of life.',
+      'Main duties: Seeking knowledge diligently, building strong moral character, respecting parents and teachers, maintaining punctuality & health, and serving society.',
+      'Conclusion: Disciplined students become the pillars of an honest, prosperous nation.',
+    ],
+    topic: 'Composition',
+    yearTag: 'Board Pattern 2024',
+  },
+  {
+    id: 'english2-w-4',
+    type: 'Composition',
+    marks: '12 Marks',
+    title: 'Write a composition on "Wonders of Modern Science"',
+    answerOutline: [
+      'Introduction: Science as a driving force of modern civilization.',
+      'Key sectors: Electricity, communication (mobile & internet), medical science (vaccines & imaging), agriculture, and transport.',
+      'Caution & Conclusion: Science is a good servant but a bad master—use it ethically for human welfare.',
+    ],
+    topic: 'Composition',
+    yearTag: 'Board Pattern 2024',
+  },
+  {
+    id: 'english2-w-5',
+    type: 'Grammar Practice',
+    marks: '10 Marks',
+    title: 'Changing Sentences — Practice Set (Voice, Degree & Sentence Types)',
+    stem: '(a) Honesty is the best policy. (Positive)  (b) None but Allah can help us. (Affirmative)  (c) He reads a book. (Passive)  (d) What a nice flower it is! (Assertive)  (e) Work hard to succeed. (Complex)',
+    answerOutline: [
+      '(a) No other policy is as good as honesty.',
+      '(b) Only Allah can help us.',
+      '(c) A book is read by him.',
+      '(d) It is a very nice flower.',
+      '(e) Work hard so that you can succeed.',
+    ],
+    topic: 'Transformation',
+    yearTag: 'Board Pattern 2025',
+  },
+  {
+    id: 'english2-w-6',
+    type: 'Grammar Practice',
+    marks: '10 Marks',
+    title: 'Passage Narration Practice (Direct to Indirect Speech)',
+    stem: 'Teacher said to Karim, "Why are you late today? Have you completed your homework?" Karim replied, "Sorry sir, I missed the bus. I have completed my homework."',
+    answerOutline: [
+      'The teacher asked Karim why he was late that day and also asked if he had completed his homework.',
+      'Karim respectfully apologized and replied that he had missed the bus, adding that he had completed his homework.',
+      'Key rules: Backshift tenses, change "today" → "that day", use "asked/if", and reflect polite "Sorry sir" with "respectfully apologized".',
+    ],
+    topic: 'Narration',
+    yearTag: 'Board Pattern 2024',
+  },
+];

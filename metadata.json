@@ -1,0 +1,6 @@
+{
+  "name": "দাখিল প্রস্তুতি — MCQ কুইজ গেম",
+  "description": "দাখিল মাদ্রাসার ১৩টি বিষয়ের প্রতিটিতে ৪০টি করে মোট ৫২০টি বোর্ড-প্যাটার্ন MCQ প্রশ্নসহ ইন্টারঅ্যাক্টিভ কুইজ গেম ও স্কোর ট্র্যাকার।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
